@@ -1,4 +1,4 @@
----
+zb---
 author: emmab
 tags:
   - introduction
@@ -65,8 +65,10 @@ print???'Learning Python!'???
 
 Which of these is Python 3 code, and which is Python 2?
 
-```python
-# Python ???
+```pythons
+d
+# Python ???sb
+
 print('Hello world!')
 
 # Python ???
